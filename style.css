@@ -170,45 +170,11 @@ p { color: var(--muted); }
   background: #fffaf6;
 }
 
-.pricing,
 .faq {
   max-width: 760px;
   padding-block: clamp(52px, 8vw, 84px);
 }
 
-.pricing {
-  border-bottom: 1px solid var(--line);
-  text-align: center;
-}
-
-.rates {
-  margin: 20px 0;
-  text-align: left;
-}
-
-.rates > div {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  gap: 12px;
-  padding: 14px 0;
-  border-bottom: 1px solid var(--line);
-  font-weight: 700;
-}
-
-.rates dt span {
-  display: block;
-  color: var(--muted);
-  font-size: .88rem;
-  font-weight: 500;
-}
-
-.rates dd {
-  margin: 0;
-  font-size: 1.4rem;
-}
-
-.pricing > p { margin-bottom: 20px; }
 .faq h2 { margin-bottom: 20px; }
 
 details { border-bottom: 1px solid var(--line); }
